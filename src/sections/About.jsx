@@ -3,7 +3,7 @@ import FeaturedProject from '../components/FeaturedProject'
 import AboutCard from '../components/About/AboutCard'
 import { MapIcon, LightbulbIcon, TargetIcon } from '../components/About/AboutIcons'
 
-const badges = ['Dijon', 'Disponible dès maintenant', 'Formation DWWM - CEF']
+const badges = ['Dijon', 'Disponible dès maintenant', 'Titre pro DWWM - CEF']
 
 const cards = [
     {
@@ -14,12 +14,12 @@ const cards = [
     {
         icon: <LightbulbIcon />,
         title: 'Mes motivations',
-        text: "Ce qui m'attire dans le code, c'est la logique et la satisfaction de construire quelque chose de concret. Aujourd'hui en formation DWWM au CEF, je travaille principalement avec React et je monte en compétences sur Laravel et Symfony.",
+        text: "Ce qui m'attire dans le code, c'est la logique et la satisfaction de construire quelque chose de concret. Titulaire du titre pro DWWM, je travaille principalement avec React et je monte en compétences sur Laravel et Symfony.",
     },
     {
         icon: <TargetIcon />,
         title: 'Mon objectif',
-        text: 'En fin de formation Développeur Web et Web Mobile, je recherche un poste de développeur web junior dans le secteur de Dijon.',
+        text: 'Titre professionnel Développeur Web et Web Mobile en poche, je recherche un poste de développeur web junior dans le secteur de Dijon.',
     },
 ]
 
