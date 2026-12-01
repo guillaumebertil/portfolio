@@ -18,7 +18,7 @@ import russellReservationsEditImg from '../assets/img/portfolio/port-russell/res
 export const projects = [
     {
         title: 'EasyFit',
-        description: "Site e-commerce de vêtements de sport développé en Symfony, que j'ai présenté lors de mon passage du titre professionnel Développeur Web et Web Mobile.",
+        description: "Site e-commerce de vêtements de sport développé en Symfony, que j'ai présenté lors de mon passage du titre professionnel Développeur Web et Web Mobile, obtenu en novembre 2026.",
         stack: ['Symfony 7', 'Twig', 'Doctrine', 'MySQL', 'EasyAdmin'],
         images: [
             { url: easyfitHomeImg, alt: 'Accueil EasyFit' },

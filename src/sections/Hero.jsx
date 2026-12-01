@@ -24,7 +24,7 @@ export default function Hero() {
                     <p className="mt-4 font-mono text-xl text-primary sm:text-2xl">&lt; Développeur web /&gt;</p>
                     <p className="mt-7 mb-9 max-w-xl text-lg leading-relaxed">
                         Après 9 ans dans la logistique militaire, je me reconvertis aujourd'hui dans le développement web.<br />
-                        Je termine actuellement une formation DWWM et je suis à la recherche d'un poste de développeur web junior.
+                        Titulaire du titre professionnel DWWM, je suis à la recherche d'un poste de développeur web junior.
                     </p>
                     <div className="flex flex-wrap gap-3">
                         <a href="#contact" className="btn btn-primary btn-lift">Me contacter</a>
